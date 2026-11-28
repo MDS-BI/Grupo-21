@@ -337,6 +337,101 @@ body {
   padding: 32px clamp(1rem, 4vw, 3rem) 72px;
 }
 
+.site-footer {
+  border-top: 1px solid var(--text);
+  background: var(--surface-dim);
+  color: var(--text);
+}
+
+.site-footer__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px clamp(1rem, 4vw, 3rem);
+}
+
+.site-footer__eyebrow,
+.site-footer__legal {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.site-footer__eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--text);
+}
+
+.site-footer__title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.site-footer__description {
+  max-width: 62ch;
+  margin: 12px 0 28px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.site-footer__columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-footer__column-title {
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.site-footer__column p,
+.site-footer__list {
+  margin: 0;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 21px;
+}
+
+.site-footer__list {
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__list li {
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-footer__list li:last-child {
+  border-bottom: 0;
+}
+
+.site-footer__column .site-footer__note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.site-footer__legal {
+  color: var(--muted);
+}
+
 .view-header {
   margin-bottom: 1.25rem;
 }
@@ -1252,6 +1347,11 @@ body {
 
   .nav-header {
     padding: 0 1rem;
+  }
+
+  .site-footer__columns {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
 
   #shop-menu {
